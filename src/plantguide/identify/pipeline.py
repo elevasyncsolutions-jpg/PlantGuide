@@ -43,3 +43,33 @@ def identify_from_image(path: Path, top_k: int = 3, with_care: bool = True) -> d
     from plantguide.identify.vision import identify_from_image as _from_image
 
     return _from_image(path, top_k=top_k, with_care=with_care)
+
+def identify_batch(top_k: int = 3) -> dict:
+    """Run identify on all sample files and return summary."""
+    from plantguide.data.loader import list_sample_files, load_sample
+    results = []
+    hits = 0
+    files = list_sample_files()
+    for path in files:
+        try:
+            sample = load_sample(path)
+            tags = sample.get("tags") or []
+            r = identify_from_tags(tags, top_k=top_k)
+            r["sample_id"] = sample.get("id")
+            r["source"] = str(path)
+            expected = sample.get("expected_species")
+            if expected and r.get("matches"):
+                top_id = str(r["matches"][0].get("species_id") or "").lower()
+                r["expected_species"] = expected
+                r["hit_top1"] = top_id == str(expected).lower()
+                if r["hit_top1"]:
+                    hits += 1
+            results.append(r)
+        except Exception as exc:
+            results.append({"sample_id": path.stem, "source": str(path), "error": str(exc)})
+    return {
+        "total": len(files),
+        "top1_hits": hits,
+        "top1_accuracy": round(hits / len(files), 3) if files else 0.0,
+        "results": results,
+    }

@@ -24,3 +24,23 @@ def test_samples_top1_hits() -> None:
         if result.get("hit_top1"):
             hits += 1
     assert hits >= int(0.7 * len(files))
+
+
+def test_identify_batch() -> None:
+    from plantguide.identify.pipeline import identify_batch
+    result = identify_batch(top_k=3)
+    assert result["total"] >= 5
+    assert "top1_hits" in result
+    assert "top1_accuracy" in result
+    assert len(result["results"]) == result["total"]
+
+
+def test_identify_batch_json_roundtrip() -> None:
+    import json
+    from pathlib import Path
+    from plantguide.identify.pipeline import identify_batch
+    result = identify_batch()
+    js = json.dumps(result, indent=2)
+    assert js
+    loaded = json.loads(js)
+    assert loaded["total"] == result["total"]
