@@ -225,6 +225,24 @@ def identify_image_cmd(
     console.print_json(data=data)
 
 
+@identify_app.command("batch")
+def identify_batch_cmd(
+    out: Path = typer.Option(
+        ...,
+        "--out",
+        "-o",
+        help="Output JSON path (e.g. data/out/batch.json)",
+    ),
+    top: int = typer.Option(3, "--top", "-k", min=1, max=20),
+) -> None:
+    """Score all sample files and write batch summary JSON."""
+    from plantguide.identify.pipeline import identify_batch
+    result = identify_batch(top_k=top)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    console.print(f"[green]Batch identify complete[/green] -> {out}")
+    console.print(f"  samples: {result['total']}  top1 hits: {result['top1_hits']}  accuracy: {result['top1_accuracy']}")
+
 @demo_app.command("photo")
 def demo_photo_cmd(
     image: Path | None = typer.Option(
