@@ -74,19 +74,31 @@ def stats_cmd() -> None:
 
 
 @species_app.command("list")
-def species_list() -> None:
+def species_list(
+    pet_safe: bool = typer.Option(False, "--pet-safe", help="Show only pet-safe species"),
+    toxic: bool = typer.Option(False, "--toxic", help="Show only toxic species"),
+) -> None:
     files = list_species_files()
     if not files:
         console.print("[yellow]No species in data/species[/yellow]")
         raise typer.Exit()
-    table = Table(title=f"Species ({len(files)})")
+    rows = []
+    for path in files:
+        sp = load_species(path)
+        if pet_safe and "pet_safe" not in (sp.get("toxicity") or []):
+            continue
+        if toxic and "toxic_to_pets" not in (sp.get("toxicity") or []):
+            continue
+        rows.append(sp)
+    table = Table(title=f"Species ({len(rows)} of {len(files)})")
     table.add_column("ID")
     table.add_column("Common name")
     table.add_column("Tags")
-    for path in files:
-        sp = load_species(path)
+    table.add_column("Toxicity")
+    for sp in rows:
         tags = ", ".join((sp.get("tags") or [])[:5])
-        table.add_row(str(sp.get("id")), str(sp.get("common_name")), tags)
+        tox = ", ".join(sp.get("toxicity") or [])
+        table.add_row(str(sp.get("id")), str(sp.get("common_name")), tags, tox)
     console.print(table)
 
 

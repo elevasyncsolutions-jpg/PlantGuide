@@ -9,5 +9,7 @@
   "difficulty": "medium",
   "description": "Classic fern with arching fronds",
   "origin": "Cultivated worldwide",
-  "toxicity": "Non-toxic to pets"
+  "toxicity": [
+    "toxic_to_pets"
+  ]
 }

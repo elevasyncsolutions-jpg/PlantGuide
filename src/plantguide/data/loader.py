@@ -31,6 +31,11 @@ def load_species(path: Path) -> dict:
     payload.setdefault("scientific_name", payload.get("id", "").replace("_", " ").title())
     payload.setdefault("tags", [])
     payload.setdefault("care", {})
+    tox = payload.get("toxicity")
+    if tox is None:
+        payload["toxicity"] = []
+    elif isinstance(tox, str):
+        payload["toxicity"] = [tox]
     return payload
 
 
