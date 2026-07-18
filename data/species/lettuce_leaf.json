@@ -1,0 +1,19 @@
+{
+  "id": "lettuce_leaf",
+  "common_name": "Leaf Lettuce",
+  "scientific_name": "Lactuca sativa var. crispa",
+  "tags": ["annual", "cool season", "edible", "outdoor", "vegetable", "quick growing", "shade tolerant"],
+  "care": {
+    "summary": "Fast-growing cool-season leafy green; perfect for spring and fall gardens.",
+    "light": "Partial to full sun — 4-6 hours; afternoon shade in heat",
+    "water": "Keep evenly moist; 1 inch per week",
+    "soil": "Moist, fertile, well-drained with high organic matter",
+    "humidity": "Average to high",
+    "temperature_c": "10-21",
+    "fertilizer": "Balanced liquid feed every 2 weeks",
+    "toxicity": "Non-toxic",
+    "common_issues": ["Bolting in heat", "Aphids", "Slugs", "Tip burn from uneven watering"],
+    "tips": ["Sow every 2 weeks for continuous harvest", "Harvest outer leaves first"]
+  },
+  "toxicity": ["pet_safe"]
+}

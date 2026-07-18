@@ -1,0 +1,5 @@
+{
+  "id": "obs_potato",
+  "tags": ["tuber", "white flower", "hilled", "full sun", "edible"],
+  "expected_species": "potato_irish"
+}

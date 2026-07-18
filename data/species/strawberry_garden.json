@@ -1,0 +1,19 @@
+{
+  "id": "strawberry_garden",
+  "common_name": "Garden Strawberry",
+  "scientific_name": "Fragaria × ananassa",
+  "tags": ["perennial", "full sun", "edible", "outdoor", "fruit", "runner", "container"],
+  "care": {
+    "summary": "Popular perennial fruit bearing sweet red berries; grows from runners.",
+    "light": "Full sun — 6-8 hours daily",
+    "water": "1-1.5 inches per week; consistent during fruiting",
+    "soil": "Slightly acidic, well-drained loam; pH 5.5-6.8",
+    "humidity": "Average",
+    "temperature_c": "15-26",
+    "fertilizer": "Balanced 10-10-10 after harvest; not during fruiting",
+    "toxicity": "Non-toxic",
+    "common_issues": ["Gray mold (Botrytis)", "Slugs", "Bird damage", "Spider mites"],
+    "tips": ["Mulch with straw to keep fruit clean", "Renovate beds every 3-4 years"]
+  },
+  "toxicity": ["pet_safe"]
+}

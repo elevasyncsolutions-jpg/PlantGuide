@@ -1,0 +1,19 @@
+{
+  "id": "corn_sweet",
+  "common_name": "Sweet Corn",
+  "scientific_name": "Zea mays subsp. saccharata",
+  "tags": ["annual", "full sun", "tall", "edible", "outdoor", "vegetable", "summer"],
+  "care": {
+    "summary": "Warm-season grass grown for its sweet, edible kernels; needs full sun and rich soil.",
+    "light": "Full sun — 6-8+ hours direct daily",
+    "water": "1-1.5 inches per week; critical during pollination and ear fill",
+    "soil": "Rich, well-drained loam; pH 5.8-7.0",
+    "humidity": "Average",
+    "temperature_c": "16-35",
+    "fertilizer": "High nitrogen before planting; side-dress when knee-high",
+    "toxicity": "Non-toxic",
+    "common_issues": ["Corn earworm", "Rust fungus", "Wind damage to tall stalks"],
+    "tips": ["Plant in blocks for good pollination", "Harvest when silk brown and kernels milky"]
+  },
+  "toxicity": ["pet_safe"]
+}

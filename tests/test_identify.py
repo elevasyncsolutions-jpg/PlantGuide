@@ -24,3 +24,9 @@ def test_samples_top1_hits() -> None:
         if result.get("hit_top1"):
             hits += 1
     assert hits >= int(0.7 * len(files))
+
+
+def test_catalog_size_at_least_149() -> None:
+    """Bounty #22: outdoor/veg pack added 8+ new species."""
+    from plantguide.data.loader import list_species_files
+    assert len(list_species_files()) >= 149
