@@ -8,5 +8,7 @@
   "light_needs": "bright_indirect",
   "difficulty": "easy",
   "origin": "Cultivated worldwide",
-  "toxicity": "Non-toxic to pets"
+  "toxicity": [
+    "toxic_to_pets"
+  ]
 }
