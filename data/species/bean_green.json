@@ -1,0 +1,19 @@
+{
+  "id": "bean_green",
+  "common_name": "Green Bean",
+  "scientific_name": "Phaseolus vulgaris",
+  "tags": ["annual", "warm season", "edible", "outdoor", "vegetable", "bush", "nitrogen-fixing"],
+  "care": {
+    "summary": "Quick-growing warm-season legume; bush or pole varieties available.",
+    "light": "Full sun — 6-8 hours daily",
+    "water": "1 inch per week; avoid wetting foliage",
+    "soil": "Well-drained, moderately fertile; pH 6.0-7.0",
+    "humidity": "Average",
+    "temperature_c": "16-27",
+    "fertilizer": "Low nitrogen (they fix their own); side-dress with compost",
+    "toxicity": "Non-toxic (raw pods toxic if undercooked)",
+    "common_issues": ["Bean rust", "Aphids", "Spider mites", "Powdery mildew"],
+    "tips": ["Pick pods regularly for more production", "Pole beans need a trellis or teepee"]
+  },
+  "toxicity": ["pet_safe"]
+}

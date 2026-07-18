@@ -1,0 +1,5 @@
+{
+  "id": "obs_onion",
+  "tags": ["bulb", "hollow leaves", "pungent", "full sun", "edible"],
+  "expected_species": "onion_bulb"
+}

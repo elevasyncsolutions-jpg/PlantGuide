@@ -1,0 +1,5 @@
+{
+  "id": "obs_corn",
+  "tags": ["tall", "grass", "yellow kernels", "full sun", "annual"],
+  "expected_species": "corn_sweet"
+}

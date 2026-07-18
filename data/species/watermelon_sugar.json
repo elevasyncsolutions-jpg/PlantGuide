@@ -1,0 +1,19 @@
+{
+  "id": "watermelon_sugar",
+  "common_name": "Watermelon",
+  "scientific_name": "Citrullus lanatus",
+  "tags": ["annual", "full sun", "edible", "outdoor", "fruit", "vine", "summer", "large"],
+  "care": {
+    "summary": "Heat-loving vine producing large, sweet melons; needs long warm season.",
+    "light": "Full sun — 8-10 hours daily",
+    "water": "Heavy — 1-2 inches weekly; reduce as fruit ripens",
+    "soil": "Sandy, well-drained loam; pH 6.0-6.8",
+    "humidity": "Low to average",
+    "temperature_c": "21-35",
+    "fertilizer": "Low nitrogen; high potassium and phosphorus during fruit set",
+    "toxicity": "Non-toxic",
+    "common_issues": ["Powdery mildew", "Cucumber beetles", "Blossom-end rot", "Fusarium wilt"],
+    "tips": ["Use black plastic mulch to warm soil", "Thin to 2-3 fruits per vine"]
+  },
+  "toxicity": ["pet_safe"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "carrot_sativus",
+  "common_name": "Carrot",
+  "scientific_name": "Daucus carota subsp. sativus",
+  "tags": ["biennial", "cool season", "edible", "outdoor", "root vegetable", "full sun"],
+  "care": {
+    "summary": "Crunchy taproot vegetable; grows best in loose, deep soil without stones.",
+    "light": "Full sun — 6 hours daily",
+    "water": "1 inch per week; consistent for straight roots",
+    "soil": "Deep, loose, sandy loam; pH 6.0-6.8; no rocks or heavy clay",
+    "humidity": "Average",
+    "temperature_c": "10-24",
+    "fertilizer": "Low nitrogen; high potassium and phosphorus",
+    "toxicity": "Non-toxic",
+    "common_issues": ["Forked roots from rocky soil", "Carrot rust fly", "Aphids", "Leaf blight"],
+    "tips": ["Thin seedlings to 2-3 inches apart", "Harvest when top of root is 1 inch across"]
+  },
+  "toxicity": ["pet_safe"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pumpkin_howden",
+  "common_name": "Pumpkin",
+  "scientific_name": "Cucurbita pepo",
+  "tags": ["annual", "full sun", "edible", "outdoor", "vegetable", "vine", "fall", "large"],
+  "care": {
+    "summary": "Classic fall squash with bright orange fruit; sprawling vine growth habit.",
+    "light": "Full sun — 6-8 hours daily",
+    "water": "1-2 inches per week; deep watering at base",
+    "soil": "Rich, well-drained loam; pH 6.0-6.8",
+    "humidity": "Average",
+    "temperature_c": "18-30",
+    "fertilizer": "Heavy feeder; compost before planting, side-dress at vine run",
+    "toxicity": "Non-toxic",
+    "common_issues": ["Powdery mildew", "Squash bugs", "Vine borers", "Blossom-end rot"],
+    "tips": ["Plant on mounds or hills", "Hand-pollinate for better fruit set"]
+  },
+  "toxicity": ["pet_safe"]
+}

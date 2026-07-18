@@ -1,0 +1,19 @@
+{
+  "id": "potato_irish",
+  "common_name": "Potato",
+  "scientific_name": "Solanum tuberosum",
+  "tags": ["annual", "cool season", "edible", "outdoor", "root vegetable", "full sun"],
+  "care": {
+    "summary": "Staple tuber crop; easy to grow in hilled rows or containers.",
+    "light": "Full sun — 6-8 hours daily",
+    "water": "1-2 inches per week; critical during tuber formation",
+    "soil": "Loose, well-drained, slightly acidic; pH 5.0-6.5",
+    "humidity": "Average",
+    "temperature_c": "13-21",
+    "fertilizer": "Low nitrogen once planted; boost potassium at flowering",
+    "toxicity": "Toxic if green (solanine in sprouts and skin)",
+    "common_issues": ["Late blight", "Colorado potato beetle", "Scab", "Wireworms"],
+    "tips": ["Hill soil around stems every 2 weeks", "Stop watering 2 weeks before harvest"]
+  },
+  "toxicity": ["toxic_to_pets"]
+}

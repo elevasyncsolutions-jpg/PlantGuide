@@ -1,0 +1,19 @@
+{
+  "id": "onion_bulb",
+  "common_name": "Onion",
+  "scientific_name": "Allium cepa",
+  "tags": ["biennial", "cool season", "edible", "outdoor", "bulb", "vegetable", "full sun"],
+  "care": {
+    "summary": "Essential kitchen bulb with pungent flavor; long-season crop.",
+    "light": "Full sun — 6-8 hours daily",
+    "water": "1 inch per week; stop when tops fall over",
+    "soil": "Well-drained, fertile loam; pH 6.0-7.0",
+    "humidity": "Low to average",
+    "temperature_c": "13-24",
+    "fertilizer": "High nitrogen early; stop when bulbing begins",
+    "toxicity": "Mildly toxic to dogs and cats",
+    "common_issues": ["Onion thrips", "Downy mildew", "Bulb rot in wet soil", "Neck rot"],
+    "tips": ["Plant sets or transplants in early spring", "Harvest when tops yellow and fall"]
+  },
+  "toxicity": ["toxic_to_pets"]
+}
